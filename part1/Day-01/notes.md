@@ -95,7 +95,7 @@ El testing no es una etapa decorativa en el desarrollo, es una actividad escenci
 
 #### 01 Las pruebas muestran la presencia de defectos
 
-Testing puede demostrar que existen errores, pero no garantizar que no quede ninguno. _Ejemplo:_ probar 100 operaciones exitosas no demuestra que todas las operaciones posbiles funcionen.
+Testing puede demostrar que existen errores, pero no garantizar que no quede ninguno. _Ejemplo:_ probar 100 operaciones exitosas no demuestra que todas las operaciones posibles funcionen.
 
 #### 02 Las pruebas exhaustivas son imposibles
 
@@ -145,3 +145,7 @@ __Habilidades no tecnicas__
 - Organizacion
 - Resolucion de problemas
 - Trabajo en equipo
+
+### Pruebas exploratorias
+
+Una prueba exploratoria consiste en investigar una aplicacion mientras se aprende su comportamiento y se disenan nuevas pruebas.
